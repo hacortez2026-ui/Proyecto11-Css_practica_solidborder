@@ -1,0 +1,43 @@
+.container {
+background-color: green;
+height: 330px;
+width: 510px;
+margin: 10px;
+padding: 10px;
+border: 3px dashed rgb(22, 22, 20);
+position: relative;
+}
+
+.P1{
+    background-color: white; 
+    border: 3px dashed rgb(22, 22, 20);
+    height: 155px;
+    margin: 5px;
+    position: absolute;
+    text-align: center;
+    width: 490px;
+}
+
+.P2{
+    background-color: white;
+    border: 3px dashed rgb(22, 22, 20);
+    height: 55px;
+    margin: 25px;
+    top: 200px;
+    position: absolute;
+    text-align: center;
+    width: 150px;
+}
+
+.P3{
+    background-color: rgb(163, 10, 10);
+    border: 3px dashed rgb(22, 22, 20);
+    height: 55px;
+    left: 200px;
+    margin: 25px;
+    position: absolute;
+    text-align: center;
+    top: 200px;
+    width: 150px;
+}
+
